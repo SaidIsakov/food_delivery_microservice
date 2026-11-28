@@ -90,8 +90,8 @@ services:
       POSTGRES_DB: catalog
       POSTGRES_USER: catalog
       POSTGRES_PASSWORD: catalog
-    expose:
-      - "5432"
+    ports:
+      - "5433:5432"
     volumes:
       - catalog-db-data:/var/lib/postgresql/data
     healthcheck:
